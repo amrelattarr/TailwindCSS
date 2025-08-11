@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body {
+    font-family: Playwrite HU, cursive;
+}
+
+.home{
+    background-image: url(../assets/imgi_13_wraper-min.png) ;
+    background-position: 50%;
+    background-size: cover;
+    min-height: 100dvh;
+}
